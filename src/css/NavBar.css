@@ -1,0 +1,147 @@
+/* NavBar.css */
+.navbar {
+    background-color: #f3f3f9;   /* light gray background */
+    color: #0f0404;              /* dark text */
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Brand */
+  .navbar .navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #100a0a;              /* dark brownish */
+    text-decoration: none;
+  }
+  
+  .navbar .navbar-brand:hover {
+    color: #ef2b15;              /* bright red-orange */
+  }
+  
+  /* Nav items */
+  .navbar .nav-item {
+    list-style: none;
+    margin: 0 10px;
+  }
+  
+  .navbar .nav-link {
+    color: #0c0808;              /* very dark gray */
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s ease;
+  }
+  
+  .navbar .nav-link:hover {
+    color: #ac1212;              /* deep red */
+  }
+  
+  .navbar .nav-link.disabled {
+    color: #9e9e9e;
+    cursor: not-allowed;
+  }
+  
+  /* Dropdown */
+  .navbar .dropdown-menu {
+    background: #283593;         /* indigo */
+    border-radius: 6px;
+    padding: 8px 0;
+  }
+  
+  .navbar .dropdown-item {
+    color: white;
+    padding: 8px 16px;
+    display: block;
+  }
+  
+  .navbar .dropdown-item:hover {
+    background: #3949ab;         /* lighter indigo */
+  }
+  
+  /* Search */
+  .navbar .d-flex {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar input[type="search"] {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #120a0a;   /* dark border */
+  }
+  
+  /* Button */
+  .navbar button {
+    margin-left: 8px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    background: #aa361d;         /* green */
+    color: #f6ecec;              /* light text */
+    cursor: pointer;
+  }
+  
+  .navbar button:hover {
+    background: #e0461f;         /* darker green */
+  }
+  
+  /* Full-width navbar */
+.navbar {
+    width: 100%;
+    background-color: #f3f3f9;
+    color: #0f0404;
+    padding: 12px 24px;
+  }
+  
+  /* Brand spacing */
+  .navbar-brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #100a0a;
+    text-decoration: none;
+    margin-right: 20px;
+  }
+  
+  .navbar-brand:hover {
+    color: #ef2b15;
+  }
+  
+  /* Links */
+  .nav-link {
+    color: #0c0808;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  
+  .nav-link:hover {
+    color: #ac1212;
+  }
+  
+  /* Toggler (hamburger) */
+  .navbar-toggler {
+    border: none;
+    background: transparent;
+    margin-left: 15px;
+  }
+  
+  /* Ensures the icon is visible */
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+  
+  /* Expanded automatically on large screens */
+  @media (min-width: 992px) {
+    .navbar-collapse {
+      display: flex !important;
+      justify-content: space-between;
+    }
+  }
+  /* Logo styling */
+.navbar-logo {
+    height: 60px;   /* adjust as needed */
+    width: 150;
+    margin-right: 2px;
+  }
+  
